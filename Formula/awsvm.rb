@@ -2,7 +2,7 @@ class Awsvm < Formula
   desc "Agent-friendly AWS configuration & environment manager with MCP server"
   homepage "https://github.com/raravena80/awsvm"
   url "https://github.com/raravena80/awsvm/archive/refs/tags/v1.4.0.tar.gz"
-  sha256 "a1fd7bdffa16dd7f6873ada0618d1ee2e5594a685627e44647926218d1bd1ef5"
+  sha256 "0c810fccaaf1fc0444b772ae1dc1503590bd43de1309cf27037949e28d01e1a3"
   license "Apache-2.0"
 
   depends_on "jq"
